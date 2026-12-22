@@ -1,6 +1,6 @@
 # Grand Agentic AI Challenge · 智能体大奖赛
 
-A bilingual event website with a static shell and a React-enhanced liquid glass participant guide. Current public copy is based on the event introduction supplied on 2 November 2026, retained at `dist/assets/GAAC_Event_Overview_2026-11-02.txt`. Prize amounts and places were confirmed on 16 November 2026; the current download is `dist/assets/GAAC_Event_Overview_2026-11-16.txt`. GAAC is the event; OAIC is the wider industry initiative.
+A bilingual event website with a static shell and a React-enhanced liquid glass participant guide. Current public copy is based on the event introduction supplied on 2 November 2026, retained at `dist/assets/GAAC_Event_Overview_2026-11-02.txt`. Prize amounts and places were confirmed on 16 November 2026; the 22 December invitation policy is reflected in the current download, `dist/assets/GAAC_Event_Overview_2026-12-22.txt`. GAAC is the event; OAIC is the wider industry initiative.
 
 ## Preview and validation
 
@@ -11,7 +11,7 @@ Run `npm ci` on a fresh checkout, then `npm run dev` and open `http://localhost:
 - `/` — event identity, purpose, US$30,000 total team prizes, 168-hour format, three applications, participation paths.
 - `/challenge/` — two stages, team scheduling, three required applications and deliverables, FAQ.
 - `/resources/` — formal 100-point assessment, optional platform engineering bonus capped at 20 across the event, detailed framework, current source download.
-- `/teams/` — captain-led applications, individual registration and teammate matching, teams of three or more, participant journey and prize conditions.
+- `/teams/` — invitation-only registration instructions and the public interest form for individuals and teams.
 - `/partners/`, `/enterprise/`, `/research/` — resource sponsorship, enterprise scenarios and projects, research and education.
 - `/ecosystem/` — continuing Testbed, Benchmark, white papers and standards, open-source solutions, training and enterprise projects; relative 90-day plan after all team windows.
 - `/involve/` — participation guidance, official event channels and local brief composer.
@@ -45,7 +45,7 @@ The homepage uses a compact event facts panel instead of the earlier abstract ca
 
 `src/liquid-guide.jsx` supplies the hover preview and real `Liquid` / `Liquid.Item` animation. `dist/glass.css` supplies translucent surfaces, backdrop blur, highlights and restrained motion in the existing sky palette. `scripts/build-ui.mjs` bundles this island with esbuild; the rest of the site remains static JavaScript. The six full content bodies are retained in the initial markup, with a readable expanded fallback if the island cannot load.
 
-Icons use `lucide-static` and are served as selected SVG masks. Lucide ISC/MIT and liquid-gooey/React notices are retained in `dist/assets/`; no visible footer icon credit is needed. Registration and team formation are marked as coming soon. The previous/next controls remain above the animated content, independent of panel height.
+Icons use `lucide-static` and are served as selected SVG masks. Lucide ISC/MIT and liquid-gooey/React notices are retained in `dist/assets/`; no visible footer icon credit is needed. Participation is by invitation only. The bilingual Tencent Survey collects an email address and an introduction. The organizers select whom to invite and email codes separately. When switching or closing the form, update `interestLink` in `dist/event-pages.js` and the fallback in `dist/teams/index.html` together. No responses are stored in this repository. The previous/next controls remain above the animated content, independent of panel height.
 
 ## GitHub Pages production
 

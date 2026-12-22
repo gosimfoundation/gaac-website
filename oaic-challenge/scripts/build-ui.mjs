@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
-const iconMap={'layers':'layers','users-alt':'users','user':'user','calendar-clock':'calendar-clock','trophy':'trophy','rocket-lunch':'rocket','presentation':'presentation','chart-histogram':'chart-column-increasing','document':'file-text','brain':'brain','shield-check':'shield-check','clock-three':'clock-3','route':'route','arrow-small-down':'arrow-down','arrow-up-right':'arrow-up-right','arrow-small-left':'arrow-left','arrow-small-right':'arrow-right','eye':'eye','handshake':'handshake','building':'building-2','graduation-cap':'graduation-cap','check':'check','bolt':'zap','star':'star','book-open-cover':'book-open'};
+const iconMap={'layers':'layers','users-alt':'users','user':'user','calendar-clock':'calendar-clock','trophy':'trophy','rocket-lunch':'rocket','presentation':'presentation','chart-histogram':'chart-column-increasing','document':'file-text','brain':'brain','shield-check':'shield-check','clock-three':'clock-3','route':'route','arrow-small-down':'arrow-down','arrow-up-right':'arrow-up-right','arrow-small-left':'arrow-left','arrow-small-right':'arrow-right','eye':'eye','handshake':'handshake','building':'building-2','graduation-cap':'graduation-cap','check':'check','bolt':'zap','star':'star','book-open-cover':'book-open','mail-open':'mail-open'};
 export const iconNames=Object.keys(iconMap);
 export async function prepareAssets(){
   const out=resolve(root,'dist/assets');await mkdir(out,{recursive:true});
